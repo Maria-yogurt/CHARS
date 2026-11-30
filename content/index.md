@@ -27,5 +27,11 @@ title: Архив персонажей
 Дополнительные материалы, события, хронология, термины и заметки о мире.
 
 ---
+## NEWS!
 
-![БАННЕР ДЛЯ ГЛАВНОЙ|604x201](https://maria-yogurt.github.io/CHARS/static/images/PROCHEE/GLAVNAYA-BANNER.jpg)
+[SOCIAL STUDIO](https://maria-yogurt.github.io/CHARS-SOCIAL-STUDIO/)
+> Инструмент для создания постов от лица персонажей данного верса (а может и не только...)
+___
+
+
+![БАННЕР ДЛЯ ГЛАВНОЙ|617x205](https://maria-yogurt.github.io/CHARS/static/images/PROCHEE/GLAVNAYA-BANNER.jpg)
