@@ -7,7 +7,8 @@ title: Архив персонажей
 > _Каждая запись — часть чего-то большего._
 
 ---
-
+![БАННЕР ДЛЯ ГЛАВНОЙ|617x205](https://maria-yogurt.github.io/CHARS/static/images/PROCHEE/GLAVNAYA-BANNER.jpg)
+___
 ## НАВИГАЦИЯ
 
 [01 / PERSONNEL — Личные дела ↗](1%20Личные%20дела/!%20Справка)
@@ -34,7 +35,3 @@ title: Архив персонажей
 
 ![SOCIALSTUDIO](https://maria-yogurt.github.io/CHARS/static/images/PROCHEE/SS.jpg)
 
-___
-
-
-![БАННЕР ДЛЯ ГЛАВНОЙ|617x205](https://maria-yogurt.github.io/CHARS/static/images/PROCHEE/GLAVNAYA-BANNER.jpg)
