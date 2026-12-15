@@ -31,6 +31,9 @@ title: Архив персонажей
 
 [SOCIAL STUDIO](https://maria-yogurt.github.io/CHARS-SOCIAL-STUDIO/)
 > Инструмент для создания постов от лица персонажей данного верса (а может и не только...)
+
+![SOCIALSTUDIO](https://maria-yogurt.github.io/CHARS/static/images/PROCHEE/SS.jpg)
+
 ___
 
 
