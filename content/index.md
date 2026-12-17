@@ -7,7 +7,7 @@ title: Архив персонажей
 > _Каждая запись — часть чего-то большего._
 
 ---
-![БАННЕР ДЛЯ ГЛАВНОЙ|617x205](https://maria-yogurt.github.io/CHARS/static/images/PROCHEE/GLAVNAYA-BANNER.jpg)
+![БАННЕР ДЛЯ ГЛАВНОЙ|690x229](https://maria-yogurt.github.io/CHARS/static/images/PROCHEE/GLAVNAYA-BANNER.jpg)
 ___
 ## НАВИГАЦИЯ
 
