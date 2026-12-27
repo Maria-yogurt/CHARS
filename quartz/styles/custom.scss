@@ -2,7 +2,7 @@
 @use "./variables.scss" as *;
 
 /* =========================================
-   CUSTOM FONTS & SIZES (Anonymous Pro)
+   CUSTOM FONTS & SIZES
    ========================================= */
 
 :root {
@@ -11,7 +11,6 @@
   --codeFont: "Anonymous Pro", monospace;
 }
 
-/* Заголовки */
 h1, .article-title {
   font-family: var(--headerFont) !important;
   font-weight: 700;
@@ -33,7 +32,6 @@ h3, h4, h5, h6 {
   line-height: 1.4 !important;
 }
 
-/* Название сайта в левом меню */
 .page-title,
 .page-title a {
   font-family: var(--headerFont) !important;
@@ -42,7 +40,6 @@ h3, h4, h5, h6 {
   line-height: 1.3 !important;
 }
 
-/* Основной текст */
 body, p, li, article,
 .archive-home .archive-intro,
 .archive-home .archive-card-description,
@@ -51,14 +48,13 @@ body, p, li, article,
   font-size: 1rem;
 }
 
-/* Защита от разъезжания страницы на телефонах */
 html, body {
   overflow-x: hidden;
   max-width: 100vw;
 }
 
 /* =========================================
-   ARCHIVE / INDEX — links and interactions
+   LINKS & INTERACTIONS
    ========================================= */
 
 a,
@@ -142,7 +138,7 @@ input:focus-visible {
 }
 
 /* =========================================
-   ARCHIVE / INDEX — homepage
+   HOMEPAGE
    ========================================= */
 
 .archive-home {
@@ -303,6 +299,10 @@ input:focus-visible {
   margin-top: 2rem;
 }
 
+/* =========================================
+   HOMEPAGE — MOBILE
+   ========================================= */
+
 @media (max-width: 600px) {
   .archive-home {
     padding-top: 0.5rem;
@@ -339,7 +339,7 @@ input:focus-visible {
 }
 
 /* =========================================
-   ARCHIVE / INDEX — sidebar and navigation
+   SIDEBAR & NAVIGATION
    ========================================= */
 
 .sidebar.left,
@@ -434,126 +434,84 @@ input:focus-visible {
 }
 
 /* =========================================
-   CHARS AUDIO ARCHIVE
+   CHARS — SIMPLE AUDIO ARCHIVE
    ========================================= */
 
 .chars-audio-archive {
-  --audio-bg: #eae5dc;
-  --audio-border: #b8aea0;
+  --audio-bg: #f3f0e8;
+  --audio-border: #d9d1c3;
   --audio-accent: #8d3543;
   --audio-text: #252522;
   --audio-muted: #777066;
 
   box-sizing: border-box;
+  display: block;
   width: 100%;
-  margin: 1.5rem 0;
-  padding: 18px 20px 12px;
+  max-width: 100%;
+  margin: 1.2rem 0;
+  padding: 15px 17px;
   background: var(--audio-bg);
   border: 1px solid var(--audio-border);
-  border-left: 4px solid var(--audio-accent);
-  border-radius: 4px;
+  border-radius: 5px;
   color: var(--audio-text);
-  box-shadow: 0 3px 9px rgba(37, 37, 34, 0.06);
-
-  .chars-audio-header,
-  .chars-audio-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    font-family: "Anonymous Pro", monospace;
-    font-size: 10px;
-    letter-spacing: 0.1em;
-  }
-
-  .chars-audio-header {
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--audio-border);
-    color: var(--audio-accent);
-    font-weight: 700;
-  }
-
-  .chars-audio-index,
-  .chars-audio-footer {
-    color: var(--audio-muted);
-  }
-
-  .chars-audio-main {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    padding: 20px 0 14px;
-  }
-
-  .chars-audio-disc {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    width: 66px;
-    height: 66px;
-    border-radius: 50%;
-    border: 1px solid #a99b8c;
-    background:
-      radial-gradient(circle, #eae5dc 0 9%, #8d3543 10% 12%, transparent 13%),
-      repeating-radial-gradient(circle, #c9c0b4 0 1px, #e0d9ce 2px 5px);
-    color: #8d3543;
-    font-family: "Anonymous Pro", monospace;
-    font-size: 9px;
-    letter-spacing: 0.08em;
-    box-shadow: 0 2px 5px rgba(37, 37, 34, 0.12);
-  }
+  overflow: hidden;
 
   .chars-audio-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
     min-width: 0;
   }
 
-  .chars-audio-label {
-    margin-bottom: 6px;
-    color: var(--audio-accent);
-    font-family: "Anonymous Pro", monospace;
-    font-size: 10px;
-    letter-spacing: 0.12em;
+  .chars-audio-disc {
+    position: relative;
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    border: 1px solid #a99b8c;
+    background:
+      radial-gradient(circle, #8d3543 0 7%, #eae5dc 8% 13%, transparent 14%),
+      repeating-radial-gradient(circle, #c9c0b4 0 1px, #e0d9ce 2px 4px);
+    box-shadow: 0 2px 5px rgba(37, 37, 34, 0.1);
+  }
+
+  .chars-audio-track {
+    min-width: 0;
   }
 
   .chars-audio-title {
     color: var(--audio-text);
-    font-size: 18px;
+    font-size: 1rem;
     font-weight: 700;
-    line-height: 1.3;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
   }
 
   .chars-audio-artist {
-    margin-top: 4px;
+    margin-top: 3px;
     color: var(--audio-muted);
-    font-size: 13px;
+    font-size: 0.85rem;
   }
 
-  .chars-audio-caption {
-    margin: 0 0 12px;
-    color: var(--audio-muted);
-    font-size: 12px;
-    font-style: italic;
+  .chars-audio-divider {
+    height: 1px;
+    margin: 13px 0 10px;
+    background: var(--audio-border);
   }
 
   audio {
     display: block;
     width: 100%;
-    height: 40px;
-    margin: 8px 0 14px;
-    accent-color: #8d3543;
-  }
-
-  .chars-audio-footer {
-    padding-top: 10px;
-    border-top: 1px dashed var(--audio-border);
-    font-size: 9px;
+    max-width: 100%;
+    height: 38px;
+    margin: 0;
+    accent-color: var(--audio-accent);
   }
 }
 
 /* =========================================
-   AUDIO ARCHIVE — DARK THEME
+   AUDIO — QUARTZ DARK THEME
    ========================================= */
 
 [saved-theme="dark"] .chars-audio-archive {
@@ -564,33 +522,24 @@ input:focus-visible {
   --audio-muted: #b8aea0;
 
   .chars-audio-disc {
-    background:
-      radial-gradient(circle, #302d2b 0 9%, #c57985 10% 12%, transparent 13%),
-      repeating-radial-gradient(circle, #66544f 0 1px, #413936 2px 5px);
     border-color: #806b65;
-    color: #c57985;
+    background:
+      radial-gradient(circle, #c57985 0 7%, #302d2b 8% 13%, transparent 14%),
+      repeating-radial-gradient(circle, #66544f 0 1px, #413936 2px 4px);
   }
 }
 
 /* =========================================
-   AUDIO ARCHIVE — MOBILE
+   AUDIO — MOBILE
    ========================================= */
 
 @media (max-width: 500px) {
   .chars-audio-archive {
-    padding: 14px 12px 10px;
-
-    .chars-audio-main {
-      gap: 12px;
-    }
+    padding: 13px;
 
     .chars-audio-disc {
-      width: 54px;
-      height: 54px;
-    }
-
-    .chars-audio-title {
-      font-size: 16px;
+      width: 38px;
+      height: 38px;
     }
   }
 }
