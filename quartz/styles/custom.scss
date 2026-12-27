@@ -1,3 +1,4 @@
+
 @use "./variables.scss" as *;
 
 /* =========================================
@@ -422,10 +423,15 @@ input:focus-visible {
   color: var(--secondary);
 }
 
+/* =========================================
+   MOBILE SIDEBAR
+   ========================================= */
+
 @media (max-width: 800px) {
   .sidebar {
     font-size: 0.95rem;
   }
+}
 
 /* =========================================
    CHARS AUDIO ARCHIVE
@@ -546,6 +552,10 @@ input:focus-visible {
   }
 }
 
+/* =========================================
+   AUDIO ARCHIVE — DARK THEME
+   ========================================= */
+
 [saved-theme="dark"] .chars-audio-archive {
   --audio-bg: #302d2b;
   --audio-border: #66544f;
@@ -561,6 +571,10 @@ input:focus-visible {
     color: #c57985;
   }
 }
+
+/* =========================================
+   AUDIO ARCHIVE — MOBILE
+   ========================================= */
 
 @media (max-width: 500px) {
   .chars-audio-archive {
