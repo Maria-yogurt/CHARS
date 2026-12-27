@@ -433,80 +433,105 @@ input:focus-visible {
   }
 }
 
-
 /* =========================================
-   CHARS — SIMPLE AUDIO ARCHIVE
+   CHARS AUDIO ARCHIVE — SIMPLE ARCHIVE
    ========================================= */
 
 .chars-audio-archive {
   --audio-bg: #f3f0e8;
-  --audio-border: #d9d1c3;
+  --audio-border: #b8aea0;
   --audio-accent: #8d3543;
   --audio-text: #252522;
   --audio-muted: #777066;
+  --audio-disc: #d9d1c3;
 
   box-sizing: border-box;
   width: 100%;
   margin: 1.2rem 0;
-  padding: 15px 17px;
+  padding: 14px 16px;
   background: var(--audio-bg);
   border: 1px solid var(--audio-border);
   border-radius: 5px;
   color: var(--audio-text);
 
-  .chars-audio-info {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    min-width: 0;
-  }
-
-  .chars-audio-disc {
-    position: relative;
-    flex-shrink: 0;
-    width: 43px;
-    height: 43px;
-    border-radius: 50%;
-    border: 1px solid #a99b8c;
-    background:
-      radial-gradient(circle, #8d3543 0 7%, #eae5dc 8% 13%, transparent 14%),
-      repeating-radial-gradient(circle, #c9c0b4 0 1px, #e0d9ce 2px 4px);
-    box-shadow: 0 2px 5px rgba(37, 37, 34, 0.1);
-  }
+  /* Название и исполнитель */
 
   .chars-audio-track {
+    display: flex;
+    align-items: center;
+    gap: 13px;
     min-width: 0;
+  }
+
+  /* Иконка винила / CD */
+
+  .chars-audio-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background:
+      radial-gradient(circle, var(--audio-disc) 0 10%, var(--audio-accent) 11% 14%, transparent 15%),
+      repeating-radial-gradient(circle, #c9c0b4 0 1px, #e0d9ce 2px 4px);
+    border: 1px solid #b8aea0;
+    color: var(--audio-accent);
+    box-shadow: 0 1px 4px rgba(37, 37, 34, 0.12);
+  }
+
+  .chars-audio-icon svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  /* Информация о композиции */
+
+  .chars-audio-info {
+    min-width: 0;
+    flex: 1;
   }
 
   .chars-audio-title {
+    margin: 0;
     color: var(--audio-text);
-    font-size: 1rem;
+    font-size: 16px;
     font-weight: 700;
-    line-height: 1.4;
+    line-height: 1.35;
   }
 
   .chars-audio-artist {
     margin-top: 3px;
     color: var(--audio-muted);
-    font-size: 0.85rem;
+    font-size: 13px;
+    line-height: 1.4;
   }
 
-  .chars-audio-divider {
-    height: 1px;
-    margin: 13px 0 10px;
-    background: var(--audio-border);
-  }
+  /* Аудиоплеер */
 
   audio {
     display: block;
     width: 100%;
-    height: 38px;
-    margin: 0;
+    height: 40px;
+    margin: 12px 0 0;
     accent-color: var(--audio-accent);
+  }
+
+  /* Необязательное описание */
+
+  .chars-audio-caption {
+    margin: 9px 0 0;
+    color: var(--audio-muted);
+    font-size: 12px;
+    font-style: italic;
+    line-height: 1.5;
   }
 }
 
-/* DARK THEME */
+/* =========================================
+   AUDIO ARCHIVE — DARK THEME
+   ========================================= */
 
 [saved-theme="dark"] .chars-audio-archive {
   --audio-bg: #302d2b;
@@ -514,23 +539,35 @@ input:focus-visible {
   --audio-accent: #c57985;
   --audio-text: #eee8df;
   --audio-muted: #b8aea0;
+  --audio-disc: #413936;
 
-  .chars-audio-disc {
-    border-color: #806b65;
+  .chars-audio-icon {
     background:
-      radial-gradient(circle, #c57985 0 7%, #302d2b 8% 13%, transparent 14%),
+      radial-gradient(circle, #413936 0 10%, #c57985 11% 14%, transparent 15%),
       repeating-radial-gradient(circle, #66544f 0 1px, #413936 2px 4px);
+    border-color: #806b65;
+    color: #c57985;
   }
 }
 
-/* MOBILE */
+/* =========================================
+   AUDIO ARCHIVE — MOBILE
+   ========================================= */
 
 @media (max-width: 500px) {
   .chars-audio-archive {
-    padding: 13px;
+    padding: 12px;
 
-    .chars-audio-disc {
-      width: 38px;
+    .chars-audio-icon {
+      width: 40px;
+      height: 40px;
+    }
+
+    .chars-audio-title {
+      font-size: 15px;
+    }
+
+    audio {
       height: 38px;
     }
   }
