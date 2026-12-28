@@ -1,8 +1,7 @@
-
 @use "./variables.scss" as *;
 
 /* =========================================
-   CUSTOM FONTS & SIZES
+   CUSTOM FONTS & SIZES (Anonymous Pro)
    ========================================= */
 
 :root {
@@ -11,6 +10,7 @@
   --codeFont: "Anonymous Pro", monospace;
 }
 
+/* Заголовки */
 h1, .article-title {
   font-family: var(--headerFont) !important;
   font-weight: 700;
@@ -32,6 +32,7 @@ h3, h4, h5, h6 {
   line-height: 1.4 !important;
 }
 
+/* Название сайта в левом меню */
 .page-title,
 .page-title a {
   font-family: var(--headerFont) !important;
@@ -40,6 +41,7 @@ h3, h4, h5, h6 {
   line-height: 1.3 !important;
 }
 
+/* Основной текст */
 body, p, li, article,
 .archive-home .archive-intro,
 .archive-home .archive-card-description,
@@ -48,13 +50,14 @@ body, p, li, article,
   font-size: 1rem;
 }
 
+/* Защита от разъезжания страницы на телефонах */
 html, body {
   overflow-x: hidden;
   max-width: 100vw;
 }
 
 /* =========================================
-   LINKS & INTERACTIONS
+   ARCHIVE / INDEX — links and interactions
    ========================================= */
 
 a,
@@ -138,7 +141,7 @@ input:focus-visible {
 }
 
 /* =========================================
-   HOMEPAGE
+   ARCHIVE / INDEX — homepage
    ========================================= */
 
 .archive-home {
@@ -299,10 +302,6 @@ input:focus-visible {
   margin-top: 2rem;
 }
 
-/* =========================================
-   HOMEPAGE — MOBILE
-   ========================================= */
-
 @media (max-width: 600px) {
   .archive-home {
     padding-top: 0.5rem;
@@ -339,7 +338,7 @@ input:focus-visible {
 }
 
 /* =========================================
-   SIDEBAR & NAVIGATION
+   ARCHIVE / INDEX — sidebar and navigation
    ========================================= */
 
 .sidebar.left,
@@ -423,10 +422,6 @@ input:focus-visible {
   color: var(--secondary);
 }
 
-/* =========================================
-   MOBILE SIDEBAR
-   ========================================= */
-
 @media (max-width: 800px) {
   .sidebar {
     font-size: 0.95rem;
@@ -434,7 +429,7 @@ input:focus-visible {
 }
 
 /* =========================================
-   CHARS — SIMPLE AUDIO ARCHIVE
+   CHARS — SIMPLE AUDIO PLAYER (QUARTZ 5)
    ========================================= */
 
 .chars-audio-archive {
@@ -445,16 +440,13 @@ input:focus-visible {
   --audio-muted: #777066;
 
   box-sizing: border-box;
-  display: block;
   width: 100%;
-  max-width: 100%;
   margin: 1.2rem 0;
   padding: 15px 17px;
   background: var(--audio-bg);
   border: 1px solid var(--audio-border);
   border-radius: 5px;
   color: var(--audio-text);
-  overflow: hidden;
 
   .chars-audio-info {
     display: flex;
@@ -463,11 +455,37 @@ input:focus-visible {
     min-width: 0;
   }
 
+  /* Обычная обложка в рамке */
+  .chars-audio-cover {
+    display: block;
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid var(--audio-border);
+    box-shadow: 0 2px 5px rgba(37, 37, 34, 0.08);
+    background: transparent !important;
+
+    /* Прозрачная PNG без рамки, тени и обрезки */
+    &.is-png {
+      border: none;
+      box-shadow: none;
+      border-radius: 0;
+      object-fit: contain;
+      background: transparent !important;
+    }
+  }
+
+  /* Запасной виниловый диск */
   .chars-audio-disc {
     position: relative;
     flex-shrink: 0;
-    width: 43px;
-    height: 43px;
+    width: 46px;
+    height: 46px;
     border-radius: 50%;
     border: 1px solid #a99b8c;
     background:
@@ -478,6 +496,7 @@ input:focus-visible {
 
   .chars-audio-track {
     min-width: 0;
+    overflow-wrap: anywhere;
   }
 
   .chars-audio-title {
@@ -485,7 +504,6 @@ input:focus-visible {
     font-size: 1rem;
     font-weight: 700;
     line-height: 1.4;
-    overflow-wrap: anywhere;
   }
 
   .chars-audio-artist {
@@ -511,7 +529,7 @@ input:focus-visible {
 }
 
 /* =========================================
-   AUDIO — QUARTZ DARK THEME
+   AUDIO PLAYER — DARK THEME
    ========================================= */
 
 [saved-theme="dark"] .chars-audio-archive {
@@ -530,12 +548,17 @@ input:focus-visible {
 }
 
 /* =========================================
-   AUDIO — MOBILE
+   AUDIO PLAYER — MOBILE
    ========================================= */
 
 @media (max-width: 500px) {
   .chars-audio-archive {
     padding: 13px;
+
+    .chars-audio-cover {
+      width: 48px;
+      height: 48px;
+    }
 
     .chars-audio-disc {
       width: 38px;
