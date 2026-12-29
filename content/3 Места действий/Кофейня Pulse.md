@@ -8,11 +8,11 @@ ___
 
 #### Днем
 
-![ФОТО С "КАРТ" PULSE (ДЕНЬ)](https://maria-yogurt.github.io/CHARS/static/images/PULSE/PULSE(DAY).jpeg)
+![concept](https://maria-yogurt.github.io/CHARS/static/images/PULSE/PULSE(DAY).jpeg)
 
 #### Ночью
 
-![ФОТО С "КАРТ" PULSE (ВЕЧЕР)](https://maria-yogurt.github.io/CHARS/static/images/PULSE/PULSE(EVENING).jpeg)
+![concept](https://maria-yogurt.github.io/CHARS/static/images/PULSE/PULSE(EVENING).jpeg)
 
 ---
 
@@ -30,7 +30,7 @@ ___
 
 Внутри пространство решено в честном, небрежном инди-лофте без показного лоска — ремонт Юра делал своими руками, оставляя фактуру материалов открытой.
 
-![ФОТО PULSE ВНУТРИ](https://maria-yogurt.github.io/CHARS/static/images/PULSE/PULSE(INSIDE).jpeg)
+![concept](https://maria-yogurt.github.io/CHARS/static/images/PULSE/PULSE(INSIDE).jpeg)
 
 * **Барная стойка:** массивная, скошенная по форме стойка в углу зала, обшитая тёплыми фактурными досками разного оттенка. На ней стоит профессиональная двухпостовая эспрессо-машина, кофемолка, стеклянный купол с выпечкой и стопки крафтовых стаканчиков.
 * **Зона у панорамных окон:** вдоль широких витрин оборудована высокая деревянная стойка-подоконник с минималистичными высокими табуретами. Отсюда открывается вид на снег, деревья и кирпичные фасады напротив; на входе лежит простой резиновый ячеистый коврик.
