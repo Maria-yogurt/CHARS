@@ -4,15 +4,12 @@ ___
 
 Кофейня открыта **[[Личное дело №3|Юрием Лазаревым]]** в 2013 году: задумывалась как понятный и независимый «запасной аэродром», но быстро превратилась в его личную мастерскую, постоянное убежище и негласную точку пересечения самых разных людей города.
 ___
-## Фасад кофейни PULSE
 
-#### Днем
-
-![concept](https://maria-yogurt.github.io/CHARS/static/images/PULSE/PULSE(DAY).jpeg)
-
-#### Ночью
-
-![concept](https://maria-yogurt.github.io/CHARS/static/images/PULSE/PULSE(EVENING).jpeg)
+> [!photos] Фасад кофейни PULSE
+> Днем
+> ![ДЕНЬ](https://maria-yogurt.github.io/CHARS/static/images/PULSE/PULSE(DAY).jpeg)
+> Вечер/Ночь
+> ![НОЧЬ](https://maria-yogurt.github.io/CHARS/static/images/PULSE/PULSE(EVENING).jpeg)
 
 ---
 
